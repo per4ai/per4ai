@@ -54,7 +54,7 @@ I am a specialized **System Developer and AI Architect** with a focus on bridgin
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-per4ai.github.io-4F46E5?style=for-the-badge&logo=github&logoColor=white)](https://per4ai.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-per4ai.github.io-4F46E5?style=for-the-badge&logo=github&logoColor=white)](https://per4ai.github.io/per4ai)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/per-anebert)
 [![Mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:per.anebert@gmail.com)
 
