@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professionell CV-mall — En sida">
+  <title>CV — Per Anebert</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ═══════════════════ SIDEBAR ═══════════════════ -->
+  <aside class="sidebar">
+
+    <!-- Profilbild -->
+    <div class="photo-wrapper">
+      <div class="photo-placeholder" id="profile-photo">
+        <img src="src/profile_image.jpg" alt="Per Anebert" class="profile-img">
+      </div>
+    </div>
+
+    <!-- Namn -->
+    <h1 class="name" id="full-name">Per Anebert</h1>
+    <p class="title" id="job-title">Systemutvecklare | IT/AI-arkitekt</p>
+
+    <!-- Snabbnavigering (döljs vid utskrift) -->
+    <nav class="sidebar-nav no-print" aria-label="Sidnavigering">
+      <a href="index.html" class="nav-pill">← Startsida</a>
+      <a href="resume.html" class="nav-pill">English version</a>
+    </nav>
+
+    <!-- Kontakt -->
+    <section class="sidebar-section" id="contact-section">
+      <h2 class="sidebar-heading">Kontakt</h2>
+
+      <div class="contact-item" id="contact-email">
+        <span class="contact-icon">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M2.94 6.34l7.06 4.42 7.06-4.42A2 2 0 0 0 15 5H5a2 2 0 0 0-2.06 1.34zM18 8.18l-7.68 4.8a.5.5 0 0 1-.64 0L2 8.18V14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.18z"/></svg>
+        </span>
+        <span class="contact-text">per.anebert@gmail.com</span>
+      </div>
+
+      <div class="contact-item" id="contact-location">
+        <span class="contact-icon">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 2a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6zm0 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" clip-rule="evenodd"/></svg>
+        </span>
+        <span class="contact-text">Lund, Sverige</span>
+      </div>
+
+      <div class="contact-item" id="contact-linkedin">
+        <span class="contact-icon">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M5.075 2.5a1.575 1.575 0 1 1 0 3.15 1.575 1.575 0 0 1 0-3.15zM3.5 7h3.15v10H3.5V7zm5.6 0h3.02v1.37h.04c.42-.8 1.45-1.63 2.98-1.63 3.19 0 3.78 2.1 3.78 4.83V17h-3.15v-4.8c0-1.14-.02-2.61-1.59-2.61-1.59 0-1.84 1.24-1.84 2.53V17H9.1V7z"/></svg>
+        </span>
+        <span class="contact-text">linkedin.com/in/per-anebert</span>
+      </div>
+    </section>
+
+    <!-- Färdigheter -->
+    <section class="sidebar-section" id="skills-section">
+      <h2 class="sidebar-heading">Färdigheter</h2>
+
+      <div class="skill" id="skill-1">
+        <div class="skill-label">Java / Spring Boot</div>
+        <div class="skill-bar"><div class="skill-fill" style="--level: 90%"></div></div>
+      </div>
+      <div class="skill" id="skill-2">
+        <div class="skill-label">C# / .NET</div>
+        <div class="skill-bar"><div class="skill-fill" style="--level: 85%"></div></div>
+      </div>
+      <div class="skill" id="skill-3">
+        <div class="skill-label">AI & LLM Integration</div>
+        <div class="skill-bar"><div class="skill-fill" style="--level: 80%"></div></div>
+      </div>
+      <div class="skill" id="skill-4">
+        <div class="skill-label">Cloud Native / Microservices</div>
+        <div class="skill-bar"><div class="skill-fill" style="--level: 80%"></div></div>
+      </div>
+      <div class="skill" id="skill-5">
+        <div class="skill-label">Enterprise Architecture</div>
+        <div class="skill-bar"><div class="skill-fill" style="--level: 75%"></div></div>
+      </div>
+    </section>
+
+    <!-- Språk -->
+    <section class="sidebar-section" id="languages-section">
+      <h2 class="sidebar-heading">Språk</h2>
+      <ul class="language-list">
+        <li>Svenska <span class="lang-level">— Modersmål</span></li>
+        <li>Engelska <span class="lang-level">— Flytande</span></li>
+        <li>Tyska <span class="lang-level">— Grundläggande</span></li>
+      </ul>
+    </section>
+  </aside>
+
+  <!-- ═══════════════════ HUVUDINNEHÅLL ═══════════════════ -->
+  <main class="content">
+
+    <!-- Profil / Sammanfattning -->
+    <section class="section" id="profile-section">
+      <h2 class="section-heading">
+        <span class="heading-icon">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 2a5 5 0 0 0-5 5v1a5 5 0 0 0 10 0V7a5 5 0 0 0-5-5zm-7 14a7 7 0 0 1 14 0v1H3v-1z" clip-rule="evenodd"/></svg>
+        </span>
+        Profil
+      </h2>
+      <p class="summary" id="profile-summary">
+        Specialiserad systemutvecklare och AI-arkitekt med fokus på att överbrygga klyftan mellan avancerad teknik och affärsvärde. Jag har skapat en unik akademisk väg genom att kombinera datavetenskaplig kärnkompetens med spetsforskning inom AI och strategiskt digitalt ledarskap. Jag brinner för att hjälpa organisationer förverkliga sin AI-strategi genom robust arkitektur och kunskapsdelning.
+      </p>
+
+      <div class="expertise-domains">
+        <div class="domain-tag">AI & Intelligenta System</div>
+        <div class="domain-tag">Strategiskt Digitalt Ledarskap</div>
+        <div class="domain-tag">IT-arkitektur & Roadmaps</div>
+        <div class="domain-tag">Cloud Native Utveckling</div>
+      </div>
+    </section>
+
+    <!-- Projekt -->
+    <section class="section" id="projects-section">
+      <h2 class="section-heading">
+        <span class="heading-icon">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.22l.97 2.91a.5.5 0 0 1-.47.66H6.72a.5.5 0 0 1-.47-.66L7.22 15H5a2 2 0 0 1-2-2V5zm2 0h10v8H5V5z" clip-rule="evenodd"/></svg>
+        </span>
+        Projekt
+      </h2>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <article class="project-card" id="project-1"
+          data-title="Agentiskt multi-agentsystem (koncept)"
+          data-image="src/images/image-project-1-1.jpg, src/images/image-project-1-2.jpg"
+          data-detail="Utvecklade ett arkitektoniskt ramverk för agentiska multi-agentsystem som utnyttjar LLM-agenter för att lösa komplexa uppgifter genom NLP-analys och modellering. Genom att översätta avancerade tekniska teorier till skalbara implementeringsmetoder integrerades systemen i affärsprocesser med visuella verktyg (BPMN). Detta tillvägagångssätt överbryggade klyftan mellan teoretiska koncept och praktiska tillämpningar, förenklade strategiska diskussioner och skapade en grund för att konfigurera egna AI-system som en intern kärnkompetens.">
+          <div class="project-card-accent"></div>
+          <h3 class="project-name">Agentiska Multi-Agentsystem</h3>
+          <p class="project-desc">Arkitektoniskt ramverk som använder LLM-agenter för NLP-analys och modellering.</p>
+          <div class="project-tags">
+            <span class="tag">LLM Agents</span>
+            <span class="tag">NLP</span>
+            <span class="tag">BPMN</span>
+          </div>
+          <span class="card-expand-hint">Klicka för detaljer</span>
+        </article>
+
+        <article class="project-card" id="project-2"
+          data-title="Intelligent system för spam-identifiering"
+          data-image="src/images/image-project-2-1.jpg, src/images/image-project-2-2.jpg"
+          data-detail="Utvecklade en avancerad prototyp för spam-identifiering som kombinerar traditionell Machine Learning (Naive Bayes) med moderna LLM-modeller (Llama 3/Mistral). Innehåller en Gradio-baserad dashboard för visualisering av prestanda i realtid. Systemet adresserar affärsbehov genom Department Routing och Named Entity Recognition (NER), vilket möjliggör automatiserad triagering av inkommande e-post till rätt avdelning (Ekonomi, HR eller Juridik). Tester visar 98% precision med Naive Bayes, medan LLM-analys tillför kritisk semantisk förståelse för att särskilja legala fakturor från sofistikerat nätfiske.">
+          <div class="project-card-accent"></div>
+          <h3 class="project-name">Spam-identifiering</h3>
+          <p class="project-desc">Hybrid ML/LLM-prototyp för automatiserad e-posttriagering och avdelningsstyrning.</p>
+          <div class="project-tags">
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Llama 3 / Mistral</span>
+            <span class="tag">Gradio</span>
+          </div>
+          <span class="card-expand-hint">Klicka för detaljer</span>
+        </article>
+
+        <article class="project-card" id="project-3"
+          data-title="Region Skånes Digitalisering - Den strategiska dimensionen"
+          data-image="src/images/image-project-3-1.jpg, src/images/image-project-3-2.jpg, src/images/image-project-3-3.jpg, src/images/image-project-3-4.jpg"
+          data-detail="Analyserade Region Skånes digitalisering i ljuset av globala megatrender som en åldrande befolkning och accelererande teknikutveckling. Studien fokuserar på hur digitala strategier koordineras och implementeras i en komplex myndighetsorganisation med silostrukturer. Resultatet understryker att digital transformation styrs av strategi snarare än enbart teknik, men noterar utmaningar med parallella styrdokument i en demokratiskt styrd organisation.">
+          <div class="project-card-accent"></div>
+          <h3 class="project-name">Region Skånes Digitalisering</h3>
+          <p class="project-desc">Strategisk studie kring digital transformation i en komplex vårdorganisation.</p>
+          <div class="project-tags">
+            <span class="tag">Digitalisering</span>
+            <span class="tag">Strategi</span>
+          </div>
+          <span class="card-expand-hint">Klicka för detaljer</span>
+        </article>
+
+        <article class="project-card" id="project-4"
+          data-title="AI-driven intressentsimulering"
+          data-image="src/images/image-project-4-1.jpg, src/images/image-project-4-2.jpg, src/images/image-project-4-3.jpg"
+          data-detail="Utvecklade en metod för att höja framgångsgraden i komplexa projekt genom konfigurerade AI-agenter. Projektet simulerar intressenter inom en sjukhusorganisation (t.ex. medicinsk chef, IT-chef, patientföreträdare). Genom att låta agenter delta i simulerade diskussioner identifieras risker och etiska dilemman i ett tidigt skede. Detta möjliggör dynamiska SWOT-modeller och riskanalyser, vilket adresserar vanliga orsaker till projektmisslyckanden som otydliga krav. Resultatet är en robust beslutsplattform som minskar osäkerheten inför genomförandet.">
+          <div class="project-card-accent"></div>
+          <h3 class="project-name">Intressentsimulering</h3>
+          <p class="project-desc">Metod för projekteffektivisering som använder LLM-agenter för att simulera intressenter.</p>
+          <div class="project-tags">
+            <span class="tag">Förstudie</span>
+            <span class="tag">Projektledning</span>
+          </div>
+          <span class="card-expand-hint">Klicka för detaljer</span>
+        </article>
+
+         <article class="project-card" id="project-5"
+          data-title="Kartläggning och optimering av verksamhetsprocesser"
+          data-image="src/images/image-project-5-1.jpg, src/images/image-project-5-2.jpg"
+          data-detail="Analyserade och kartlade processer för en kursgård för att lösa problem med borttappade bokningar och bristande kommunikation. Ersatte manuell hantering med en formell process modell och identifierade flaskhalsar i informationsflödet. Projektet definierade verksamhetsobjekt som länkar samman informations- och datamodeller, vilket skapade en brygga mot framtida IT-system. Resultatet blev en detaljerad och optimerad processvy som utgör ett konkret beslutsunderlag för digitalisering och resursutnyttjande.">
+          <div class="project-card-accent"></div>
+          <h3 class="project-name">Verksamhetsprocesser</h3>
+          <p class="project-desc">Kartläggning och optimering av manuella flöden inför digital transformation.</p>
+          <div class="project-tags">
+            <span class="tag">Digitalisering</span>
+            <span class="tag">Verksamhetsutveckling</span>
+          </div>
+          <span class="card-expand-hint">Klicka för detaljer</span>
+        </article>
+
+        <article class="project-card" id="project-6"
+          data-title="Verksamhets- och IT-arkitektur"
+          data-image="src/images/image-project-6-1.jpg, src/images/image-project-6-2.jpg, src/images/image-project-6-3.jpg, src/images/image-project-6-4.jpg"
+          data-detail="Adresserade utmaningar med legacysystem i en butiksverksamhet genom att ta fram en omfattande målarkitektur. Med hjälp av BPMN kartlades processer och en mikrotjänstbaserad arkitektur designades för att möjliggöra automatiserad B2B-orderläggning. Genom en GAP-analys integrerades även framtida behov av datadriven marknadsföring och IoT-säkerhet. Resultatet blev en robust färdplan för digital transformation som säkrar framtida tillväxt genom optimerade flöden.">
+          <div class="project-card-accent"></div>
+          <h3 class="project-name">IT-arkitektur & Roadmaps</h3>
+          <p class="project-desc">BPMN-baserad arkitektur och färdplan för mikrotjänster i en handelsverksamhet.</p>
+          <div class="project-tags">
+            <span class="tag">Enterprise Architecture</span>
+            <span class="tag">Digitalisering</span>
+            <span class="tag">BPMN</span>
+            <span class="tag">Processoptimering</span>
+          </div>
+          <span class="card-expand-hint">Klicka för detaljer</span>
+        </article>
+
+         <article class="project-card" id="project-7"
+          data-title="Geospatial analys & kartografisk design"
+          data-image="src/images/image-project-7-1.jpg"
+          data-detail="I mina GIS-projekt har jag utvecklat avancerade analyser för miljöövervakning och logistik genom att kartlägga övergödningshalter i Västra Götalands grunda vikar. Genom vektoranalys och GRASS-verktyget v.net.distance optimerades framkörningsvägar till undersökningspunkter med hänsyn till geografiska begränsningar som avstånd till land. För centrala Göteborg genomförde jag en rumslig temperaturanalys med IDW-interpolering för att identifiera och beräkna arean av stadens kallaste zoner. Slutligen visualiserade jag demografiska mönster för Lifelong Learning genom heatmaps över studenters spridning i Sverige. Analysen förenade rumslig täthet i regioner som Stockholm och Malmö med åldersstruktur för att ge strategiska insikter om regionalt deltagande i högre utbildning. Dessa projekt demonstrerar min förmåga att transformera komplexa datakällor till visuella beslutsunderlag med hög precision i QGIS Genom att kombinera teknisk precision med strategisk visualisering skapar jag mervärde i organisationers beslutsfattande kring både miljö och samhällsplanering.">
+          <div class="project-card-accent"></div>
+          <h3 class="project-name">Geospatial GIS analys</h3>
+          <p class="project-desc">Genom avancerad vektor- och rasteranalys har jag transformerat komplexa miljö-, temperatur- och demografidata till strategiska beslutsunderlag med hög precision i QGIS.</p>
+          <div class="project-tags">
+            <span class="tag">QGIS</span>
+            <span class="tag">Interpolation</span>
+            <span class="tag">Spatial Data</span>
+          </div>
+          <span class="card-expand-hint">Klicka för detaljer</span>
+         </article>
+
+        <article class="project-card" id="project-8"
+          data-title="GeoAI-baserad Väderanalys för regional planering"
+          data-image="src/images/image-project-8-1.jpg, src/images/image-project-8-2.jpg, src/images/image-project-8-3.jpg"
+          data-detail="Inom ramen för kursen Geospatial Python utvecklade jag SMHI Weather Dashboard, ett system för realtidsövervakning som gör väderdata handlingskraftig för regional planering och samhällsinformation. Projektet kombinerar officiell data från SMHI:s API med geografiska gränser från SCB genom avancerade spatiala joins och koordinattransformeringar i Python. Den strategiska dimensionen utgörs av integrationen av en lokal LLM (Gemma 3:1B) via Ollama, vilket möjliggör automatiserade väderanalyser i realtid utan beroende av externa molntjänster, vilket säkerställer full dataintegritet. Med ett interaktivt Gradio-gränssnitt kan användare visualisera parametrar som nederbörd och vind genom Folium-kartor och historisk arkivering. Resultatet är ett skalbart beslutsstöd som demonstrerar hur GeoAI och Distributed AI (DAI) kan generera insiktsfulla analyser under mänsklig tillsyn (Human-in-the-loop). Genom att förena teknisk precision med strategisk suveränitet skapas en robust plattform för framtidens vädertjänster.">
+          <div class="project-card-accent"></div>
+          <h3 class="project-name">GeoAI-based Weather Dashboard</h3>
+          <p class="project-desc">En interaktiv Python-applikation som förenar geospatiala realtidsdata med lokala AI-modeller för suverän väderanalys och regionalt beslutsstöd</p>
+
+          <div class="project-tags">
+           <span class="tag">GeoAI</span>
+          <span class="tag">Sovereign AI</span>
+          <span class="tag">Gradio</span>
+          </div>
+          <span class="card-expand-hint">Klicka för detaljer</span>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- Utbildning -->
+    <section class="section" id="education-section">
+      <h2 class="section-heading" style="display: flex; justify-content: space-between; align-items: center;">
+        <span style="display: flex; align-items: center; gap: 0.55rem;">
+          <span class="heading-icon">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10.394 2.08a1 1 0 0 0-.788 0l-7 3a1 1 0 0 0 0 1.84L5 8.18v3.32A6.003 6.003 0 0 0 10 17a6.003 6.003 0 0 0 5-5.5V8.18l2.394-1.026a1 1 0 0 0 0-1.838l-7-3.001zM15 8.61l-5 2.143-5-2.143V11.5A4.002 4.002 0 0 0 10 15a4.002 4.002 0 0 0 5-3.5V8.61z"/></svg>
+          </span>
+          Utbildning
+        </span>
+        <a href="courses.html" class="no-print" style="font-size: 0.85rem; padding: 0.4rem 0.8rem; border: 1px solid var(--border-color, #334155); border-radius: 6px; color: inherit; text-decoration: none; font-weight: normal; cursor: pointer;">Visa kurser</a>
+      </h2>
+
+
+      <article class="edu-entry" id="education-1">
+        <div class="timeline-header">
+          <div>
+            <h3 class="entry-title">Avancerade studier på masternivå (40 hp)</h3>
+            <p class="entry-org">Mittuniversitetet, Högskolan i Skövde, Örebro universitet</p>
+          </div>
+          <span class="entry-date">Pågående</span>
+        </div>
+        <ul class="entry-details">
+            <li>Specialisering inom distribuerad AI, multi-agentsystem och LLM-implementering.</li>
+            <li>Avancerade kurser inom hybridbeslutsfattande och digital samdesign i vården.</li>
+        </ul>
+      </article>
+
+      <article class="edu-entry" id="education-2">
+        <div class="timeline-header">
+          <div>
+            <h3 class="entry-title">Filosofie kandidatexamen i tillämpad IT (180 hp)</h3>
+            <p class="entry-org">Göteborgs universitet</p>
+          </div>
+          <span class="entry-date">Klar 2026</span>
+        </div>
+        <ul class="entry-details">
+            <li>Examen uppbyggd genom specialiserade fristående kurser för maximalt fokus och djup.</li>
+            <li>Kärnfokus på systemutveckling, IT-arkitektur och digital transformation.</li>
+        </ul>
+      </article>
+
+      <article class="edu-entry" id="education-3">
+        <div class="timeline-header">
+          <div>
+            <h3 class="entry-title">Specialiserade YH-certifieringar (150 poäng)</h3>
+            <p class="entry-org">Diverse anordnare</p>
+          </div>
+          <span class="entry-date">2022 — 2023</span>
+        </div>
+        <ul class="entry-details">
+            <li>Python-programmering med AI-utveckling.</li>
+            <li>Cloud Native Computing och mikrotjänster (Java/Spring Boot).</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Erfarenhet -->
+    <section class="section" id="experience-section">
+      <h2 class="section-heading">
+        <span class="heading-icon">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 4V3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3zm2-1h4v1H8V3z" clip-rule="evenodd"/></svg>
+        </span>
+        Erfarenhet
+      </h2>
+
+      <div class="timeline">
+        <article class="timeline-entry" id="experience-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-header">
+            <div>
+              <h3 class="entry-title">Oberoende utvecklare & IT-konsult</h3>
+              <p class="entry-org">Egenverksamhet · Lund</p>
+            </div>
+            <span class="entry-date">2019 — 2022</span>
+          </div>
+          <ul class="entry-details">
+            <li>Fullstack-utveckling och strategisk IT-rådgivning för små och medelstora företag.</li>
+            <li>Implementering av kundanpassade mjukvarulösningar med fokus på processautomatisering och dataintegration.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ═══════════════════ PROJEKTMODAL ═══════════════════ -->
+<dialog class="project-modal" id="project-modal">
+  <div class="modal-inner">
+    <button class="modal-close" id="modal-close" aria-label="Stäng">
+      <svg viewBox="0 0 20 20" fill="currentColor" width="20" height="20"><path d="M6.28 5.22a.75.75 0 0 0-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 1 0 1.06 1.06L10 11.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L11.06 10l3.72-3.72a.75.75 0 0 0-1.06-1.06L10 8.94 6.28 5.22z"/></svg>
+    </button>
+    <h3 class="modal-title" id="modal-title"></h3>
+    <div class="modal-image-wrapper" id="modal-image-wrapper">
+
+      <button class="modal-nav prev" id="modal-prev" aria-label="Föregående bild">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="24" height="24"><path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
+      </button>
+
+      <div id="modal-image-container" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;"></div>
+
+      <button class="modal-nav next" id="modal-next" aria-label="Nästa bild">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="24" height="24"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" /></svg>
+      </button>
+
+      <!-- Placeholder -->
+      <div class="modal-image-placeholder" id="modal-image-placeholder">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="8" width="40" height="32" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+          <circle cx="16" cy="20" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+          <path d="M4 32l10-8 8 6 8-10 14 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+    <p class="modal-description" id="modal-description"></p>
+  </div>
+</dialog>
+
+<!-- Skript -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    /* ── Animationer vid inläsning ── */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.section, .sidebar-section, .photo-wrapper, .name, .title')
+      .forEach(el => observer.observe(el));
+
+    /* ── Projektmodal och karusell ── */
+    const modal       = document.getElementById('project-modal');
+    const modalTitle  = document.getElementById('modal-title');
+    const modalDesc   = document.getElementById('modal-description');
+    const modalImgCont = document.getElementById('modal-image-container');
+    const modalPlaceholder = document.getElementById('modal-image-placeholder');
+    const closeBtn    = document.getElementById('modal-close');
+    const prevBtn     = document.getElementById('modal-prev');
+    const nextBtn     = document.getElementById('modal-next');
+
+    let currentImages = [];
+    let currentIndex = 0;
+
+    const updateModalImage = () => {
+      modalImgCont.innerHTML = '';
+      if (currentImages.length > 0) {
+        modalPlaceholder.style.display = 'none';
+        const img = document.createElement('img');
+        img.src = currentImages[currentIndex];
+        img.alt = modalTitle.textContent;
+        img.className = 'modal-image';
+        modalImgCont.appendChild(img);
+
+        prevBtn.style.display = currentImages.length > 1 ? 'flex' : 'none';
+        nextBtn.style.display = currentImages.length > 1 ? 'flex' : 'none';
+      } else {
+        modalPlaceholder.style.display = 'flex';
+        prevBtn.style.display = 'none';
+        nextBtn.style.display = 'none';
+      }
+    };
+
+    document.querySelectorAll('.project-card').forEach(card => {
+      card.addEventListener('click', () => {
+        modalTitle.textContent = card.dataset.title  || '';
+        modalDesc.textContent  = card.dataset.detail || '';
+
+        const imageStr = card.dataset.image || '';
+        currentImages = imageStr ? imageStr.split(',').map(s => s.trim()).filter(s => s !== '') : [];
+        currentIndex = 0;
+
+        updateModalImage();
+        modal.showModal();
+      });
+    });
+
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
+      updateModalImage();
+    });
+
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % currentImages.length;
+      updateModalImage();
+    });
+
+    closeBtn.addEventListener('click', () => modal.close());
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.close();
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="sv" class="h-full bg-slate-950 text-slate-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Udemy Certifikat & Självstudier | Per Anebert</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    /* Custom scrollbar to match index.html */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+    .cert-card {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .cert-card:hover {
+      transform: translateY(-4px);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between font-sans antialiased selection:bg-brand-500/30">
+
+  <!-- TOP HEADER & NAVIGATION -->
+  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-40 transition-all">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="p-2 bg-brand-500/10 rounded-lg text-brand-500 border border-brand-500/20 hover:bg-brand-500/20 transition-colors">
+          <i data-lucide="cpu" class="w-6 h-6"></i>
+        </a>
+        <div>
+          <a href="index.html" class="text-xl font-bold tracking-tight text-white hover:text-brand-400 transition-colors">Per Anebert</a>
+          <p class="text-xs text-slate-400 font-medium tracking-wide uppercase">Enterprise AI Orchestrator & Developer</p>
+        </div>
+      </div>
+      
+      <!-- Navigation Links -->
+      <nav class="flex flex-wrap items-center gap-1.5 bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs sm:text-sm font-medium">
+        <a href="index.html" class="px-3.5 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-900 transition-all flex items-center gap-1.5">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          Startsida
+        </a>
+        <a href="resume-sv.html" class="px-3.5 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-900 transition-all flex items-center gap-1.5">
+          <i data-lucide="user" class="w-4 h-4"></i>
+          CV (SV)
+        </a>
+        <a href="resume.html" class="px-3.5 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-900 transition-all flex items-center gap-1.5">
+          <i data-lucide="globe" class="w-4 h-4"></i>
+          CV (EN)
+        </a>
+        <a href="deep-dive-projects.html" class="px-3.5 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-900 transition-all flex items-center gap-1.5">
+          <i data-lucide="folder-git-2" class="w-4 h-4"></i>
+          Projekt
+        </a>
+        <span class="px-3.5 py-2 rounded-lg bg-amber-500/20 text-amber-300 border border-amber-500/30 flex items-center gap-1.5 font-semibold">
+          <i data-lucide="award" class="w-4 h-4 text-amber-400"></i>
+          Udemy Certifikat
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-6xl w-full mx-auto px-4 py-8 flex-grow space-y-8">
+
+    <!-- HERO BANNER -->
+    <div class="bg-gradient-to-r from-slate-900 via-indigo-950/40 to-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-800 shadow-xl relative overflow-hidden">
+      <div class="absolute -right-20 -top-20 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl"></div>
+      <div class="relative z-10 space-y-4 max-w-3xl">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="px-3 py-1 bg-amber-500/10 text-amber-400 text-xs font-semibold rounded-full border border-amber-500/20 uppercase tracking-wider flex items-center gap-1.5">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            Praktisk Fördjupning & Egendrivet Lärande
+          </span>
+          <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs font-semibold rounded-full border border-slate-700">
+            340 timmar certifierade studier
+          </span>
+        </div>
+        
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
+          Udemy Certificate Experiences
+        </h1>
+        
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+          Som komplement till min formella akademiska kandidatexamen och avancerade masterkurser har jag investerat över 340 timmar i strukturerade självstudier. Här samlas certifikat från industriledande kurser som speglar mitt djupa fokus på <strong>Java & Spring-ekosystemet</strong>, mikrotjänstearkitektur, DevOps (Docker, Kubernetes, Terraform) samt modern webbutveckling.
+        </p>
+
+        <!-- Context note regarding CV -->
+        <div class="p-3.5 bg-slate-950/70 border border-slate-800 rounded-xl text-xs text-slate-400 flex items-start gap-3">
+          <i data-lucide="info" class="w-5 h-5 text-indigo-400 shrink-0 mt-0.5"></i>
+          <div>
+            <span class="font-semibold text-slate-200">Varför en separat certifikatsida?</span>
+            Kurscertifikat värderas olika i branschen och ersätter inte formell akademisk examen eller arbetslivserfarenhet. Genom att lyfta ut dem till en egen samling hålls det formella CV:t strikt akademiskt och koncist, samtidigt som du här får full transparens kring mina praktiska verktyg, labbprojekt och tekniska nyfikenhet.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- METRICS GRID -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-sm flex items-center gap-3">
+        <div class="p-2.5 bg-amber-500/10 text-amber-400 rounded-lg border border-amber-500/20">
+          <i data-lucide="award" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="text-xl font-bold text-white">13</div>
+          <div class="text-xs text-slate-400">Slutförda Certifikat</div>
+        </div>
+      </div>
+      
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-sm flex items-center gap-3">
+        <div class="p-2.5 bg-brand-500/10 text-brand-400 rounded-lg border border-brand-500/20">
+          <i data-lucide="clock" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="text-xl font-bold text-white">340 h</div>
+          <div class="text-xs text-slate-400">Certifierad Kurstid</div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-sm flex items-center gap-3">
+        <div class="p-2.5 bg-emerald-500/10 text-emerald-400 rounded-lg border border-emerald-500/20">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="text-xl font-bold text-white">145.5 h</div>
+          <div class="text-xs text-slate-400">Java & Spring Fokus</div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-sm flex items-center gap-3">
+        <div class="p-2.5 bg-sky-500/10 text-sky-400 rounded-lg border border-sky-500/20">
+          <i data-lucide="container" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="text-xl font-bold text-white">45.5 h</div>
+          <div class="text-xs text-slate-400">DevOps & Cloud</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENTERPRISE RELEVANCE & TRUST BAR -->
+    <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-3">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 border-b border-slate-800/80 pb-3">
+        <div class="flex items-center gap-2.5">
+          <div class="p-1.5 bg-amber-500/10 text-amber-400 rounded-lg border border-amber-500/20">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h2 class="text-sm font-bold text-white tracking-wide">Industristandard & Enterprise-relevans</h2>
+            <p class="text-xs text-slate-400">Samma utbildningsplattform och kursmaterial som globala teknik- och industribolag nyttjar för internutbildning av ingenjörer och utvecklingsteam:</p>
+          </div>
+        </div>
+        <span class="text-[11px] text-amber-400/90 font-mono bg-amber-500/10 px-2.5 py-1 rounded-full border border-amber-500/20 self-start md:self-auto shrink-0 flex items-center gap-1">
+          <i data-lucide="check" class="w-3 h-3"></i>
+          Enterprise Verified
+        </span>
+      </div>
+
+      <!-- Company Badges -->
+      <div class="flex flex-wrap items-center gap-2 pt-1">
+        <span class="px-3 py-1.5 bg-slate-950 text-slate-200 rounded-xl text-xs font-semibold border border-slate-800 flex items-center gap-2 shadow-inner hover:border-slate-700 transition-colors">
+          <i data-lucide="building-2" class="w-3.5 h-3.5 text-blue-400"></i>
+          Ericsson
+        </span>
+        <span class="px-3 py-1.5 bg-slate-950 text-slate-200 rounded-xl text-xs font-semibold border border-slate-800 flex items-center gap-2 shadow-inner hover:border-slate-700 transition-colors">
+          <i data-lucide="network" class="w-3.5 h-3.5 text-cyan-400"></i>
+          Cisco
+        </span>
+        <span class="px-3 py-1.5 bg-slate-950 text-slate-200 rounded-xl text-xs font-semibold border border-slate-800 flex items-center gap-2 shadow-inner hover:border-slate-700 transition-colors">
+          <i data-lucide="cpu" class="w-3.5 h-3.5 text-indigo-400"></i>
+          Samsung
+        </span>
+        <span class="px-3 py-1.5 bg-slate-950 text-slate-200 rounded-xl text-xs font-semibold border border-slate-800 flex items-center gap-2 shadow-inner hover:border-slate-700 transition-colors">
+          <i data-lucide="server" class="w-3.5 h-3.5 text-emerald-400"></i>
+          Hewlett Packard Enterprise (HPE)
+        </span>
+        <span class="px-3 py-1.5 bg-slate-950 text-slate-200 rounded-xl text-xs font-semibold border border-slate-800 flex items-center gap-2 shadow-inner hover:border-slate-700 transition-colors">
+          <i data-lucide="car" class="w-3.5 h-3.5 text-slate-300"></i>
+          Volkswagen
+        </span>
+        <span class="px-3 py-1.5 bg-slate-950 text-slate-200 rounded-xl text-xs font-semibold border border-slate-800 flex items-center gap-2 shadow-inner hover:border-slate-700 transition-colors">
+          <i data-lucide="landmark" class="w-3.5 h-3.5 text-amber-400"></i>
+          Citi
+        </span>
+        <span class="px-3 py-1.5 bg-slate-950 text-slate-200 rounded-xl text-xs font-semibold border border-slate-800 flex items-center gap-2 shadow-inner hover:border-slate-700 transition-colors">
+          <i data-lucide="video" class="w-3.5 h-3.5 text-sky-400"></i>
+          Vimeo
+        </span>
+        <span class="px-3 py-1.5 bg-slate-950 text-slate-200 rounded-xl text-xs font-semibold border border-slate-800 flex items-center gap-2 shadow-inner hover:border-slate-700 transition-colors">
+          <i data-lucide="package" class="w-3.5 h-3.5 text-rose-400"></i>
+          Procter & Gamble (P&G)
+        </span>
+      </div>
+    </div>
+
+    <!-- FILTER TABS & SEARCH -->
+    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 bg-slate-900/60 p-3 rounded-2xl border border-slate-800">
+      
+      <!-- Category Pills -->
+      <div class="flex flex-wrap items-center gap-1.5" id="category-filters">
+        <button onclick="filterCategory('all')" data-cat="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all bg-brand-600 text-white shadow-sm shadow-brand-900/40">
+          Alla (13)
+        </button>
+        <button onclick="filterCategory('java')" data-cat="java" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800">
+          Java & Spring (5)
+        </button>
+        <button onclick="filterCategory('devops')" data-cat="devops" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800">
+          DevOps & Cloud (3)
+        </button>
+        <button onclick="filterCategory('fullstack')" data-cat="fullstack" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800">
+          Web & Fullstack (3)
+        </button>
+        <button onclick="filterCategory('python')" data-cat="python" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800">
+          Python (1)
+        </button>
+        <button onclick="filterCategory('mobile')" data-cat="mobile" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800">
+          Mobil (2)
+        </button>
+      </div>
+
+      <!-- Quick Search Bar -->
+      <div class="relative min-w-[220px]">
+        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-2.5"></i>
+        <input 
+          type="text" 
+          id="cert-search" 
+          placeholder="Sök kurser, teknik, instruktör..." 
+          oninput="handleSearch()"
+          class="w-full bg-slate-950 border border-slate-800 rounded-xl pl-9 pr-3 py-1.5 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-500 transition-colors"
+        >
+      </div>
+    </div>
+
+    <!-- CERTIFICATES GRID -->
+    <div id="certs-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- 1. Java Masterclass -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="java" data-search="java programming masterclass tim buchalka goran lochert oop collections streams threads multithreading">
+        <div>
+          <!-- Thumbnail Image -->
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(0)">
+            <img src="src/certs/UC-d136e353-341d-4a46-a252-fc4af1ae859c.jpg" alt="Java Programming Masterclass" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-amber-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                80.5 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Mars 2020</span>
+              <span class="font-mono text-slate-500">UC-d136e353...</span>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-amber-400 tracking-wider">Java Ekosystemet</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Java Programming Masterclass for Software Developers
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktörer: Tim Buchalka, Goran Lochert</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              En djupgående och omfattande genomgång av kärn-Java: objektorienterad design, minneshantering, multithreading, Collections Framework samt funktionella strömmar och lambdas.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Java SE</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">OOP</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Multithreading</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Streams</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Footer Actions -->
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(0)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-d136e353-341d-4a46-a252-fc4af1ae859c.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 2. Spring & Hibernate -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="java" data-search="spring hibernate chad darby spring boot jpa inversion of control dependency injection rest api">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(1)">
+            <img src="src/certs/UC-7OCWE6ZP.jpg" alt="Spring and Hibernate for Beginners" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-amber-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                41.5 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Mars 2019</span>
+              <span class="font-mono text-slate-500">UC-7OCWE6ZP</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-amber-400 tracking-wider">Java & Backend</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Spring & Hibernate for Beginners (includes Spring Boot)
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktör: Chad Darby</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Grundpelarna i enterprise Java: Spring Core, IoC/DI, Hibernate ORM med databasrelationer, transaktionshantering och REST-tjänster med Spring Boot.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Spring Boot</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Hibernate / JPA</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">REST API</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(1)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-7OCWE6ZP.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 3. Master Microservices with Spring Boot & Cloud -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="java" data-search="microservices spring boot spring cloud in28minutes eureka zuul gateway resilience feign">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(2)">
+            <img src="src/certs/UC-1I6SB77S.jpg" alt="Master Microservices with Spring Boot and Spring Cloud" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-amber-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                11.0 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Maj 2019</span>
+              <span class="font-mono text-slate-500">UC-1I6SB77S</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-amber-400 tracking-wider">Mikrotjänster & Cloud</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Master Microservices with Spring Boot and Spring Cloud
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktör: in28Minutes Official</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Arkitektur för distribuerade system: service discovery (Eureka), dynamisk routing med API Gateway, feltolerans och lastbalansering mellan mikrotjänster.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Spring Cloud</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Microservices</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">API Gateway</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Eureka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(2)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-1I6SB77S.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 4. Docker & Kubernetes -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="devops" data-search="docker kubernetes stephen grider containerization pods deployments ingress ci cd">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(3)">
+            <img src="src/certs/UC-08039ffa-7f1e-413f-9e35-9a8ecd157948.jpg" alt="Docker and Kubernetes" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-sky-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                22.0 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Januari 2021</span>
+              <span class="font-mono text-slate-500">UC-08039ffa...</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-sky-400 tracking-wider">DevOps & Containrar</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Docker and Kubernetes: The Complete Guide
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktör: Stephen Grider</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Containerisering av fullstack-system, multi-container Docker Compose, produktions-kluster med Kubernetes Pods, Services, Ingress Controllers och automatiserade CI/CD-pipeliner.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Docker</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Kubernetes</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Pods & Services</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">CI/CD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(3)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-08039ffa-7f1e-413f-9e35-9a8ecd157948.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 5. Learn DevOps (Terraform & Azure DevOps) -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="devops" data-search="devops docker kubernetes terraform azure devops in28minutes ranga karanam ravi s ci cd iac">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(4)">
+            <img src="src/certs/UC-b400cbfb-35a6-4d51-a037-5420f7bf72ed.jpg" alt="Learn DevOps Docker Kubernetes Terraform Azure DevOps" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-sky-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                21.5 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Juli 2022</span>
+              <span class="font-mono text-slate-500">UC-b400cbfb...</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-sky-400 tracking-wider">Cloud & IaC</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Learn DevOps: Docker, Kubernetes, Terraform and Azure DevOps
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktörer: in28Minutes, Ravi S, Ranga Karanam</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Infrastruktur som kod (IaC) med Terraform, containerhantering i Kubernetes och uppsättning av end-to-end leveranspipeliner med Azure DevOps.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Terraform</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Azure DevOps</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Kubernetes</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">IaC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(4)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-b400cbfb-35a6-4d51-a037-5420f7bf72ed.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 6. Full Stack: Angular and Spring Boot -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="fullstack" data-search="full stack angular spring boot chad darby harinath kuntamukkala typescript rest api">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(5)">
+            <img src="src/certs/UC-542d08aa-4e55-4d97-be77-2861ec39d0e0.jpg" alt="Full Stack Angular and Spring Boot" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-emerald-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                12.0 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Maj 2020</span>
+              <span class="font-mono text-slate-500">UC-542d08aa...</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-emerald-400 tracking-wider">Fullstack Utveckling</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Full Stack: Angular and Spring Boot
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktörer: Chad Darby, Harinath Kuntamukkala</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Komplett end-to-end arkitektur: reaktiv frontend i Angular kopplad till Spring Boot REST-tjänster, säkerhet, sessionshantering och databaslagring.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Spring Boot</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Angular</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">TypeScript</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">REST API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(5)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-542d08aa-4e55-4d97-be77-2861ec39d0e0.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 7. Angular - The Complete Guide -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="fullstack" data-search="angular the complete guide maximilian schwarzmuller typescript rxjs state management components routing spa">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(6)">
+            <img src="src/certs/UC-51624b32-d44c-4cd1-98f1-fa2a902f13ce.jpg" alt="Angular - The Complete Guide" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-emerald-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                33.5 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>September 2020</span>
+              <span class="font-mono text-slate-500">UC-51624b32...</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-emerald-400 tracking-wider">Modern Frontend</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Angular - The Complete Guide
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktör: Maximilian Schwarzmüller</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Omfattande specialistkurs inom Angular: TypeScript, reaktiv hantering med RxJS, state management, modulär arkitektur och avancerad routing.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Angular</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">TypeScript</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">RxJS</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">SPA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(6)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-51624b32-d44c-4cd1-98f1-fa2a902f13ce.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 8. Design Patterns in Java -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="java" data-search="design patterns in java dmitri nesteruk gof solid clean code creational structural behavioral architecture">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(7)">
+            <img src="src/certs/UC-a1e2baab-15fd-4440-9a89-6f9080c2b30c.jpg" alt="Design Patterns in Java" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-amber-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                10.5 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>April 2020</span>
+              <span class="font-mono text-slate-500">UC-a1e2baab...</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-amber-400 tracking-wider">Mjukvaruarkitektur</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Design Patterns in Java
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktör: Dmitri Nesteruk</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Praktisk tillämpning av Gang of Four (GoF) designmönster i modern Java: Factory, Singleton, Observer, Strategy, Decorator samt SOLID-principer för underhållbar kod.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Design Patterns</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">SOLID</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Clean Code</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Java</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(7)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-a1e2baab-15fd-4440-9a89-6f9080c2b30c.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 9. Deploy Java Spring Apps to AWS -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="devops" data-search="deploy java spring apps online amazon cloud aws chad darby harinath kuntamukkala elastic beanstalk rds">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(8)">
+            <img src="src/certs/UC-2ee427dd-d2c1-4a7f-8b93-8e458be837dc.jpg" alt="Deploy Java Spring Apps Online to AWS" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-sky-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                2.0 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Maj 2020</span>
+              <span class="font-mono text-slate-500">UC-2ee427dd...</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-sky-400 tracking-wider">Molndriftsättning</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Deploy Java Spring Apps Online to AWS
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktörer: Chad Darby, Harinath Kuntamukkala</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Praktisk molndriftsättning av Spring Boot-applikationer och integrerad AWS RDS-databas med Elastic Beanstalk och säkra nätverkskonfigurationer.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">AWS</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Elastic Beanstalk</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">RDS</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Spring Boot</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(8)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-2ee427dd-d2c1-4a7f-8b93-8e458be837dc.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 10. Complete Python Bootcamp -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="python" data-search="complete python bootcamp jose portilla python 3 data structures oop scripting automation data science">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(9)">
+            <img src="src/certs/UC-e131d5e0-87bb-40f6-bdd0-44e8cd1a93cd.jpg" alt="Complete Python Bootcamp" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-indigo-500/90 text-white font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                22.0 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Juni 2020</span>
+              <span class="font-mono text-slate-500">UC-e131d5e0...</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-indigo-400 tracking-wider">Python & Data</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Complete Python Bootcamp: Go from zero to hero in Python 3
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktör: Jose Portilla</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Grundläggande till avancerad Python 3: objektorientering, moduler, filhantering och automatisering som utgör den praktiska grunden för mina senare AI-, LLM- och GeoAI-projekt.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Python 3</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">OOP</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Automation</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Data Scripting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(9)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-e131d5e0-87bb-40f6-bdd0-44e8cd1a93cd.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 11. Ionic - Build iOS, Android & Web Apps -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="mobile" data-search="ionic build ios android web apps angular maximilian schwarzmuller cross platform mobile">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(10)">
+            <img src="src/certs/UC-d0c4fbac-b837-4792-be23-202101b97502.jpg" alt="Ionic - Build iOS Android Web Apps with Ionic and Angular" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-teal-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                20.5 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Maj 2021</span>
+              <span class="font-mono text-slate-500">UC-d0c4fbac...</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-teal-400 tracking-wider">Mobilutveckling</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                Ionic - Build iOS, Android & Web Apps with Ionic & Angular
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktör: Maximilian Schwarzmüller</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Plattformsoberoende applikationsutveckling: bygga enhetliga, responsiva appar för mobil och webb med delad Angular-kodbas och enhetsspecifika API-bryggor.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Ionic</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Angular</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Cross-Platform</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Mobile UI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(10)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-d0c4fbac-b837-4792-be23-202101b97502.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 12. The Complete Android N Developer Course -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="mobile" data-search="android developer course rob percival marc stock codestars java mobile sdk sqlite apps">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(11)">
+            <img src="src/certs/UC-2N0XIOCC.jpg" alt="The Complete Android N Developer Course" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-teal-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                32.5 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Mars 2019</span>
+              <span class="font-mono text-slate-500">UC-2N0XIOCC</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-teal-400 tracking-wider">Mobilutveckling</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                The Complete Android N Developer Course
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktörer: Rob Percival, Marc Stock</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Klassisk mobilutveckling i Java för Android SDK: UI-layouter, livscykelhantering, SQLite-databaser, kartintegration och nätverkskommunikation.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Android SDK</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Java</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">SQLite</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Mobile APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(11)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-2N0XIOCC.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+      <!-- 13. The Complete Web Developer Course 2.0 -->
+      <article class="cert-card bg-slate-900 rounded-2xl border border-slate-800 hover:border-brand-500/50 shadow-lg overflow-hidden flex flex-col justify-between group" data-category="fullstack" data-search="complete web developer course rob percival html5 css3 javascript bootstrap backend databases api">
+        <div>
+          <div class="relative h-48 bg-slate-950 border-b border-slate-800 overflow-hidden cursor-pointer" onclick="openCertModal(12)">
+            <img src="src/certs/UC-9GKPATO8.jpg" alt="The Complete Web Developer Course 2.0" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3">
+              <span class="px-2.5 py-1 bg-emerald-500/90 text-slate-950 font-bold text-[11px] rounded-md shadow-md flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                30.5 timmar
+              </span>
+            </div>
+            <div class="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span class="p-1.5 bg-slate-900/90 text-white rounded-lg border border-slate-700 block">
+                <i data-lucide="zoom-in" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[11px] text-slate-400">
+              <span>Februari 2019</span>
+              <span class="font-mono text-slate-500">UC-9GKPATO8</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-3">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-emerald-400 tracking-wider">Webbgrund & Fullstack</span>
+              <h3 class="text-base font-bold text-white group-hover:text-brand-300 transition-colors line-clamp-2 mt-0.5">
+                The Complete Web Developer Course 2.0
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Instruktör: Rob Percival</p>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed line-clamp-3">
+              Bred förståelse för webbens teknologiska fundament: semantisk HTML5, modern CSS3, JavaScript DOM-manipulering samt klient-serverarkitektur.
+            </p>
+            <div class="flex flex-wrap gap-1 pt-1">
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">HTML5</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">CSS3</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">JavaScript</span>
+              <span class="px-2 py-0.5 bg-slate-950 text-slate-300 rounded text-[10px] font-mono border border-slate-800">Web APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 border-t border-slate-800/60 mt-3 flex items-center justify-between gap-2">
+          <button onclick="openCertModal(12)" class="flex-1 px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+            Granska certifikat
+          </button>
+          <a href="src/certs/UC-9GKPATO8.pdf" target="_blank" class="px-3 py-2 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-white rounded-lg text-xs font-medium border border-slate-800 transition-colors flex items-center gap-1" title="Öppna original-PDF">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400"></i>
+            PDF
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Empty search state -->
+    <div id="no-results" class="hidden text-center py-16 bg-slate-900/50 rounded-2xl border border-slate-800">
+      <i data-lucide="search-x" class="w-10 h-10 text-slate-500 mx-auto mb-3"></i>
+      <h3 class="text-base font-bold text-white">Inga certifikat matchade din sökning</h3>
+      <p class="text-xs text-slate-400 mt-1">Prova att rensa sökfältet eller byt kategori.</p>
+      <button onclick="resetFilters()" class="mt-4 px-4 py-2 bg-brand-600 hover:bg-brand-500 text-white rounded-xl text-xs font-medium transition-colors">
+        Återställ filter
+      </button>
+    </div>
+
+  </main>
+
+  <!-- LIGHTBOX / CERTIFICATE MODAL -->
+  <div id="cert-modal" class="fixed inset-0 z-50 overflow-y-auto hidden" role="dialog" aria-modal="true">
+    <div class="fixed inset-0 bg-slate-950/85 backdrop-blur-md transition-opacity" onclick="closeCertModal()"></div>
+    
+    <div class="flex min-h-full items-center justify-center p-3 sm:p-6 text-center">
+      <div class="relative transform overflow-hidden rounded-2xl bg-slate-900 border border-slate-800 text-left shadow-2xl transition-all w-full max-w-4xl animate-scale-up" onclick="event.stopPropagation()">
+        
+        <!-- Modal Top Bar -->
+        <div class="p-4 sm:p-5 bg-slate-950 border-b border-slate-800 flex items-center justify-between gap-4">
+          <div class="space-y-0.5">
+            <span id="modal-category" class="px-2 py-0.5 bg-amber-500/10 text-amber-400 text-[10px] font-bold rounded border border-amber-500/20 uppercase">
+              Kategori
+            </span>
+            <h3 id="modal-title" class="text-lg sm:text-xl font-bold text-white line-clamp-1">Projektnamn</h3>
+            <p id="modal-meta" class="text-xs text-slate-400">Instruktör & Datum</p>
+          </div>
+          
+          <div class="flex items-center gap-2">
+            <a id="modal-pdf-link" href="#" target="_blank" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium transition-colors flex items-center gap-1.5">
+              <i data-lucide="download" class="w-4 h-4 text-rose-400"></i>
+              <span class="hidden sm:inline">Öppna PDF</span>
+            </a>
+            <button onclick="closeCertModal()" class="p-2 bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white rounded-lg transition-colors">
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- High-Res Certificate Image -->
+        <div class="p-4 sm:p-6 bg-slate-950/50 flex items-center justify-center min-h-[300px] max-h-[70vh] overflow-auto">
+          <img id="modal-img" src="" alt="Certifikat" class="max-w-full max-h-[65vh] object-contain rounded-lg shadow-xl border border-slate-800">
+        </div>
+
+        <!-- Modal Bottom Bar with Navigation -->
+        <div class="p-4 bg-slate-950 border-t border-slate-800 flex items-center justify-between">
+          <button onclick="prevCert()" class="px-3 py-2 bg-slate-900 hover:bg-slate-800 text-slate-300 rounded-lg text-xs font-medium flex items-center gap-1.5 border border-slate-800">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            Föregående
+          </button>
+          <span id="modal-counter" class="text-xs text-slate-400 font-mono">1 / 13</span>
+          <button onclick="nextCert()" class="px-3 py-2 bg-slate-900 hover:bg-slate-800 text-slate-300 rounded-lg text-xs font-medium flex items-center gap-1.5 border border-slate-800">
+            Nästa
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800 bg-slate-950 py-6 text-center text-xs text-slate-500 space-y-2 mt-8">
+    <p>© 2026 Per Anebert • Enterprise AI Orchestrator & Systemutvecklare</p>
+    <p>Akademisk kandidatexamen (Jan 2026) kombinerad med certifierad praktisk spetskompetens.</p>
+  </footer>
+
+  <!-- JAVASCRIPT FOR FILTERING, SEARCH & MODAL -->
+  <script>
+    const certsData = [
+      {
+        id: "UC-d136e353-341d-4a46-a252-fc4af1ae859c",
+        title: "Java Programming Masterclass for Software Developers",
+        category: "Java & OOP",
+        hours: "80.5 timmar",
+        date: "16 mars 2020",
+        instructor: "Tim Buchalka, Goran Lochert",
+        jpg: "src/certs/UC-d136e353-341d-4a46-a252-fc4af1ae859c.jpg",
+        pdf: "src/certs/UC-d136e353-341d-4a46-a252-fc4af1ae859c.pdf"
+      },
+      {
+        id: "UC-7OCWE6ZP",
+        title: "Spring & Hibernate for Beginners (includes Spring Boot)",
+        category: "Java Enterprise",
+        hours: "41.5 timmar",
+        date: "25 mars 2019",
+        instructor: "Chad Darby",
+        jpg: "src/certs/UC-7OCWE6ZP.jpg",
+        pdf: "src/certs/UC-7OCWE6ZP.pdf"
+      },
+      {
+        id: "UC-1I6SB77S",
+        title: "Master Microservices with Spring Boot and Spring Cloud",
+        category: "Mikrotjänster",
+        hours: "11.0 timmar",
+        date: "8 maj 2019",
+        instructor: "in28Minutes Official",
+        jpg: "src/certs/UC-1I6SB77S.jpg",
+        pdf: "src/certs/UC-1I6SB77S.pdf"
+      },
+      {
+        id: "UC-08039ffa-7f1e-413f-9e35-9a8ecd157948",
+        title: "Docker and Kubernetes: The Complete Guide",
+        category: "DevOps & Containrar",
+        hours: "22.0 timmar",
+        date: "18 januari 2021",
+        instructor: "Stephen Grider",
+        jpg: "src/certs/UC-08039ffa-7f1e-413f-9e35-9a8ecd157948.jpg",
+        pdf: "src/certs/UC-08039ffa-7f1e-413f-9e35-9a8ecd157948.pdf"
+      },
+      {
+        id: "UC-b400cbfb-35a6-4d51-a037-5420f7bf72ed",
+        title: "Learn DevOps: Docker, Kubernetes, Terraform and Azure DevOps",
+        category: "DevOps & IaC",
+        hours: "21.5 timmar",
+        date: "16 juli 2022",
+        instructor: "in28Minutes, Ravi S, Ranga Karanam",
+        jpg: "src/certs/UC-b400cbfb-35a6-4d51-a037-5420f7bf72ed.jpg",
+        pdf: "src/certs/UC-b400cbfb-35a6-4d51-a037-5420f7bf72ed.pdf"
+      },
+      {
+        id: "UC-542d08aa-4e55-4d97-be77-2861ec39d0e0",
+        title: "Full Stack: Angular and Spring Boot",
+        category: "Fullstack Web",
+        hours: "12.0 timmar",
+        date: "27 maj 2020",
+        instructor: "Chad Darby, Harinath Kuntamukkala",
+        jpg: "src/certs/UC-542d08aa-4e55-4d97-be77-2861ec39d0e0.jpg",
+        pdf: "src/certs/UC-542d08aa-4e55-4d97-be77-2861ec39d0e0.pdf"
+      },
+      {
+        id: "UC-51624b32-d44c-4cd1-98f1-fa2a902f13ce",
+        title: "Angular - The Complete Guide",
+        category: "Frontend Web",
+        hours: "33.5 timmar",
+        date: "14 september 2020",
+        instructor: "Maximilian Schwarzmüller",
+        jpg: "src/certs/UC-51624b32-d44c-4cd1-98f1-fa2a902f13ce.jpg",
+        pdf: "src/certs/UC-51624b32-d44c-4cd1-98f1-fa2a902f13ce.pdf"
+      },
+      {
+        id: "UC-a1e2baab-15fd-4440-9a89-6f9080c2b30c",
+        title: "Design Patterns in Java",
+        category: "Arkitektur & Mönster",
+        hours: "10.5 timmar",
+        date: "21 april 2020",
+        instructor: "Dmitri Nesteruk",
+        jpg: "src/certs/UC-a1e2baab-15fd-4440-9a89-6f9080c2b30c.jpg",
+        pdf: "src/certs/UC-a1e2baab-15fd-4440-9a89-6f9080c2b30c.pdf"
+      },
+      {
+        id: "UC-2ee427dd-d2c1-4a7f-8b93-8e458be837dc",
+        title: "Deploy Java Spring Apps Online to Amazon Cloud (AWS)",
+        category: "Cloud Deployment",
+        hours: "2.0 timmar",
+        date: "7 maj 2020",
+        instructor: "Chad Darby, Harinath Kuntamukkala",
+        jpg: "src/certs/UC-2ee427dd-d2c1-4a7f-8b93-8e458be837dc.jpg",
+        pdf: "src/certs/UC-2ee427dd-d2c1-4a7f-8b93-8e458be837dc.pdf"
+      },
+      {
+        id: "UC-e131d5e0-87bb-40f6-bdd0-44e8cd1a93cd",
+        title: "Complete Python Bootcamp: Go from zero to hero in Python 3",
+        category: "Python & Data",
+        hours: "22.0 timmar",
+        date: "19 juni 2020",
+        instructor: "Jose Portilla",
+        jpg: "src/certs/UC-e131d5e0-87bb-40f6-bdd0-44e8cd1a93cd.jpg",
+        pdf: "src/certs/UC-e131d5e0-87bb-40f6-bdd0-44e8cd1a93cd.pdf"
+      },
+      {
+        id: "UC-d0c4fbac-b837-4792-be23-202101b97502",
+        title: "Ionic - Build iOS, Android & Web Apps with Ionic & Angular",
+        category: "Cross-Platform Mobile",
+        hours: "20.5 timmar",
+        date: "15 maj 2021",
+        instructor: "Maximilian Schwarzmüller",
+        jpg: "src/certs/UC-d0c4fbac-b837-4792-be23-202101b97502.jpg",
+        pdf: "src/certs/UC-d0c4fbac-b837-4792-be23-202101b97502.pdf"
+      },
+      {
+        id: "UC-2N0XIOCC",
+        title: "The Complete Android N Developer Course",
+        category: "Mobilutveckling",
+        hours: "32.5 timmar",
+        date: "14 mars 2019",
+        instructor: "Rob Percival, Marc Stock",
+        jpg: "src/certs/UC-2N0XIOCC.jpg",
+        pdf: "src/certs/UC-2N0XIOCC.pdf"
+      },
+      {
+        id: "UC-9GKPATO8",
+        title: "The Complete Web Developer Course 2.0",
+        category: "Webbgrund",
+        hours: "30.5 timmar",
+        date: "14 februari 2019",
+        instructor: "Rob Percival",
+        jpg: "src/certs/UC-9GKPATO8.jpg",
+        pdf: "src/certs/UC-9GKPATO8.pdf"
+      }
+    ];
+
+    let currentCertIndex = 0;
+    let currentCategory = 'all';
+
+    function filterCategory(cat) {
+      currentCategory = cat;
+      
+      // Update pill buttons
+      document.querySelectorAll('#category-filters button').forEach(btn => {
+        if (btn.getAttribute('data-cat') === cat) {
+          btn.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all bg-brand-600 text-white shadow-sm shadow-brand-900/40';
+        } else {
+          btn.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800';
+        }
+      });
+
+      applyFilters();
+    }
+
+    function handleSearch() {
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const query = document.getElementById('cert-search').value.toLowerCase().trim();
+      const articles = document.querySelectorAll('#certs-grid article');
+      let visibleCount = 0;
+
+      articles.forEach(article => {
+        const cat = article.getAttribute('data-category');
+        const search = article.getAttribute('data-search') || '';
+        
+        const matchesCat = (currentCategory === 'all' || cat === currentCategory);
+        const matchesQuery = (!query || search.includes(query) || article.innerText.toLowerCase().includes(query));
+
+        if (matchesCat && matchesQuery) {
+          article.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          article.classList.add('hidden');
+        }
+      });
+
+      const noRes = document.getElementById('no-results');
+      if (visibleCount === 0) {
+        noRes.classList.remove('hidden');
+      } else {
+        noRes.classList.add('hidden');
+      }
+    }
+
+    function resetFilters() {
+      document.getElementById('cert-search').value = '';
+      filterCategory('all');
+    }
+
+    function openCertModal(index) {
+      currentCertIndex = index;
+      renderModalContent();
+      document.getElementById('cert-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCertModal() {
+      document.getElementById('cert-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function renderModalContent() {
+      const cert = certsData[currentCertIndex];
+      if (!cert) return;
+
+      document.getElementById('modal-category').innerText = cert.category;
+      document.getElementById('modal-title').innerText = cert.title;
+      document.getElementById('modal-meta').innerText = `${cert.instructor} • ${cert.date} • ${cert.hours}`;
+      document.getElementById('modal-img').src = cert.jpg;
+      document.getElementById('modal-pdf-link').href = cert.pdf;
+      document.getElementById('modal-counter').innerText = `${currentCertIndex + 1} / ${certsData.length}`;
+    }
+
+    function nextCert() {
+      currentCertIndex = (currentCertIndex + 1) % certsData.length;
+      renderModalContent();
+    }
+
+    function prevCert() {
+      currentCertIndex = (currentCertIndex - 1 + certsData.length) % certsData.length;
+      renderModalContent();
+    }
+
+    // Keyboard support: ESC to close, Left/Right arrow to navigate
+    window.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('cert-modal');
+      if (modal.classList.contains('hidden')) return;
+
+      if (e.key === 'Escape') {
+        closeCertModal();
+      } else if (e.key === 'ArrowRight') {
+        nextCert();
+      } else if (e.key === 'ArrowLeft') {
+        prevCert();
+      }
+    });
+
+    if (typeof lucide !== 'undefined') {
+      lucide.createIcons();
+    }
+  </script>
+</body>
+</html>
+

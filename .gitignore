@@ -1,0 +1,41 @@
+# macOS & IDE files
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+.ollamassist/
+
+# Private job applications, ads, transcripts, prompts & backups
+application/
+job/
+bakgrund/
+prompts/
+proj_docs/
+backup/
+backup2/
+backup3/
+backup_sv_v2/
+src_backup/
+src/Sceendumps/
+namnlös mapp/
+
+# Root transcript files & old drafts
+Kandidat.pdf
+Kandidat.rtf
+Magister_Master.pdf
+Magister_Master.rtf
+Magister_Program-BRP-kurskod.rtf
+Yrkeshögskola.pdf
+Yrkeshögskola.rtf
+CV*Your Name*
+index2.html
+projects.html
+pro-vis-ai-div.html
+style1.css
+
+# Unused assets
+src/banner.png
+src/certs/trusted_by_company.png
+src/images/image-project-9-1.jpg
+*In*Per-Anebert.pdf
+
