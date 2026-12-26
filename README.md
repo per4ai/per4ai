@@ -2,13 +2,11 @@
 
 # Hi there, I'm Per Anebert 👋
 
-<img src="src/orange-rob.png" alt="Profile Head" width="200" style="border-radius:50%; margin-bottom: 20px;">
-
 ### 🚀 Enterprise AI Orchestrator & System Developer
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF9F0A&center=true&vCenter=true&width=435&lines=Bridging+Business+and+AI;Enterprise+AI+Architecture;System+Development+%26+Integration)](https://git.io/typing-svg)
 
-**[✨ View my Interactive Resume & Portfolio](https://per4ai.github.io) ✨**
+**[✨ View my Interactive Resume & Portfolio](https://per4ai.github.io/per4ai) ✨**
 
 </div>
 
@@ -56,7 +54,7 @@ I am a specialized **System Developer and AI Architect** with a focus on bridgin
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-per4ai.github.io-4F46E5?style=for-the-badge&logo=github&logoColor=white)](https://per4ai.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-per4ai.github.io-4F46E5?style=for-the-badge&logo=github&logoColor=white)](https://per4ai.github.io/per4ai)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/per-anebert)
 [![Mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:per.anebert@gmail.com)
 
