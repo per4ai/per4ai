@@ -41,6 +41,10 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #475569;
     }
+    dialog::backdrop {
+      background: rgba(2, 6, 23, 0.88);
+      backdrop-filter: blur(8px);
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col justify-between font-sans antialiasedSelection Selection:bg-brand-500/30">
@@ -67,10 +71,6 @@
         <button id="tab-profile-en" onclick="window.location.href='resume.html'" class="px-3.5 py-2 text-xs sm:text-sm font-medium rounded-lg transition-all duration-200 flex items-center gap-2 text-slate-300 hover:text-white hover:bg-slate-900">
           <i data-lucide="globe" class="w-4 h-4"></i>
           CV (EN)
-        </button>
-        <button id="tab-projects" onclick="window.location.href='deep-dive-projects.html'" class="px-3.5 py-2 text-xs sm:text-sm font-medium rounded-lg transition-all duration-200 flex items-center gap-2 text-slate-400 hover:text-white hover:bg-slate-900">
-          <i data-lucide="folder-git-2" class="w-4 h-4"></i>
-          Interaktiva Projekt
         </button>
         <button id="tab-certs" onclick="window.location.href='udemy-certs.html'" class="px-3.5 py-2 text-xs sm:text-sm font-medium rounded-lg transition-all duration-200 flex items-center gap-2 text-slate-400 hover:text-white hover:bg-slate-900">
           <i data-lucide="award" class="w-4 h-4 text-amber-400"></i>
@@ -167,15 +167,27 @@
             </div>
           </div>
 
-          <!-- Agile Mindset / Samarbete -->
-          <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-md">
+          <!-- BPMN & Processarbete -->
+          <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 space-y-4 shadow-md">
             <h3 class="text-md font-bold text-white flex items-center gap-2">
               <i data-lucide="users" class="text-emerald-500 w-5 h-5"></i>
-              BPMN som en Agil och Inkluderande Brygga
+              BPMN för att kartlägga och förbättra processer
             </h3>
             <p class="text-slate-300 text-xs leading-relaxed">
-              När jag ritar och modellerar system eller AI-flöden i BPMN är mitt primära mål att riva de klassiska murarna mellan utvecklare och verksamhet. Ett flödesschema i BPMN avdramatiserar komplex teknik och låter icke-tekniska medarbetare, produktägare och ledning ge omedelbar, konstruktiv feedback. Det skapar en agil arbetsmiljö där alla kan känna delaktighet i digitaliseringsresan.
+              BPMN gör arbetsflöden begripliga och ger verksamhet och IT en gemensam bild att utgå från. Översikten visar hur processarbete kan gå från nulägets utmaningar via kartläggning och analys till en gap-analys och konkreta förbättringar. Tillsammans kan vi se vad som behöver förändras och diskutera nästa steg.
             </p>
+            <figure>
+              <img
+                src="src/images/processkartlaggning-och-forbattring.png"
+                alt="Översikt av processarbete: nulägets utmaningar, kartläggning och analys med BPMN, gap-analys mot framtidsmål samt förslag på förbättringar."
+                class="w-full h-auto rounded-xl border border-slate-700/80"
+                loading="lazy"
+                decoding="async"
+              >
+              <figcaption class="mt-2 text-xs text-slate-400">
+                Från nuläge och processanalys till prioriterade förbättringar.
+              </figcaption>
+            </figure>
           </div>
 
         </div>
@@ -306,7 +318,72 @@
       </div>
     </section>
 
+    <section id="section-career-paths" class="mt-8 bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-800 space-y-5 shadow-md">
+      <div class="max-w-3xl space-y-3">
+        <span class="px-3 py-1 bg-brand-500/10 text-brand-400 text-xs font-semibold rounded-full border border-brand-500/20 uppercase tracking-wider">
+          Möjliga karriärspår
+        </span>
+        <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight">En utbildning – flera möjliga vägar</h2>
+        <p class="text-slate-300 text-sm leading-relaxed">
+          Utbildningen i tillämpad IT ger mig en grund för flera möjliga inriktningar – från processutveckling och agilt projektarbete till AI, systemarkitektur och dataanalys. Översikten visar karriärspår att utforska; vissa kräver vidare fördjupning och praktisk erfarenhet. Nästa steg kan formas av verksamhetens behov och den kompetens jag vill utveckla.
+        </p>
+      </div>
+      <figure>
+        <img
+          src="src/images/karriarvagar-tillampad-it.png"
+          alt="Karriärkarta med en kandidatexamen i tillämpad IT i centrum och sju möjliga inriktningar: AI och multiagentsystem, agilt projektledarskap, verksamhetsutveckling, Health Tech och GIS, lösningsarkitektur, säkerhetsmedveten fullstackutveckling och digital transformation."
+          class="w-full h-auto rounded-xl border border-slate-700/80"
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption class="mt-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <span class="text-xs text-slate-400">Exempel på möjliga karriärvägar från utbildningens olika ämnesområden.</span>
+          <button
+            type="button"
+            onclick="document.getElementById('career-path-modal').showModal()"
+            aria-haspopup="dialog"
+            aria-controls="career-path-modal"
+            class="inline-flex items-center justify-center gap-2 self-start sm:self-auto px-4 py-2 bg-brand-600/20 hover:bg-brand-600/30 text-brand-300 border border-brand-500/30 rounded-xl text-xs font-medium transition-all"
+          >
+            <i data-lucide="maximize-2" class="w-4 h-4" aria-hidden="true"></i>
+            Visa i större format
+          </button>
+        </figcaption>
+      </figure>
+    </section>
+
   </main>
+
+  <dialog id="career-path-modal" aria-labelledby="career-path-modal-title" onclick="if (event.target === this) this.close()" class="w-[96vw] max-w-[1440px] max-h-[95vh] overflow-y-auto bg-slate-950 text-slate-100 p-4 sm:p-6 rounded-2xl border border-slate-700 shadow-2xl">
+    <div class="flex items-start justify-between gap-4 mb-4">
+      <div>
+        <p class="text-xs text-brand-400 font-semibold uppercase tracking-wider">Möjliga karriärspår</p>
+        <h2 id="career-path-modal-title" class="text-lg sm:text-xl font-bold text-white">Från examen till möjliga inriktningar</h2>
+      </div>
+      <button
+        type="button"
+        onclick="document.getElementById('career-path-modal').close()"
+        aria-label="Stäng karriäröversikten"
+        class="shrink-0 p-2 bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white rounded-full border border-slate-700 transition-colors"
+      >
+        <i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i>
+      </button>
+    </div>
+    <figure>
+      <img
+        src="src/images/karriarvagar-tillampad-it.png"
+        alt="Karriärkarta med en kandidatexamen i tillämpad IT i centrum och sju möjliga inriktningar: AI och multiagentsystem, agilt projektledarskap, verksamhetsutveckling, Health Tech och GIS, lösningsarkitektur, säkerhetsmedveten fullstackutveckling och digital transformation."
+        class="mx-auto block max-h-[78vh] max-w-full w-auto object-contain rounded-lg"
+        decoding="async"
+      >
+      <figcaption class="mt-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-400">
+        <span>Översikten visar exempel på riktningar att bygga vidare på.</span>
+        <a href="src/images/karriarvagar-tillampad-it.png" target="_blank" rel="noopener" class="text-brand-300 hover:text-brand-200 underline underline-offset-2">
+          Öppna originalbilden i en ny flik
+        </a>
+      </figcaption>
+    </figure>
+  </dialog>
 
   <!-- PORTFOLIO OVERVIEW MODAL (PROJEKTPORTFÖLJ SOM MODAL OVANPÅ) -->
   <div id="portfolio-modal" class="fixed inset-0 z-50 overflow-y-auto hidden" role="dialog" aria-modal="true">
