@@ -8,6 +8,7 @@
 # Private job applications, ads, transcripts, prompts & backups
 application/
 job/
+jobseek_job/
 bakgrund/
 prompts/
 proj_docs/

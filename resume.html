@@ -249,6 +249,36 @@
       </div>
       <span class="card-expand-hint">Click for details</span>
       </article>
+
+      <article class="project-card" id="project-9"
+               data-title="Self-Improving Visual AI &amp; Edge-to-Cloud Vision Pipelines"
+               data-image="src/images/image-project-10-7.jpg, src/images/image-project-10-6.jpg, src/images/image-project-10-1.jpg, src/images/image-project-10-5.jpg, src/images/image-project-10-4.jpg, src/images/image-project-10-3.jpg, src/images/image-project-10-2.jpg"
+               data-detail="Across four progressive Visual AI labs (DT106A, VT2026), I designed and evaluated computer vision systems from handcrafted OpenCV pipelines (Gaussian Blur, Canny edge detection, contour tracking on NASA Artemis II lunar footage) to custom-trained YOLOv8 object detectors on Google Colab T4 GPUs (achieving 99.5% mAP50 and analyzing overfitting between YOLOv8n and YOLOv8s). In the final capstone, I architected a self-improving cascaded Visual AI loop modeled in BPMN: a fast local YOLOv8n edge detector flags low-confidence frames (40–70%) and sends batches to an encoder-free Gemma 4:12B VLM expert (via Ollama on T4 GPU) for contextual reasoning, quality filtering, and automated ground-truth labeling—followed by retraining and zero-downtime hot-swapping of best.pt back to the edge.">
+        <div class="project-card-accent"></div>
+        <h3 class="project-name">Visual AI &amp; Self-Improving Edge Pipeline</h3>
+        <p class="project-desc">End-to-end computer vision combining OpenCV, YOLOv8 cloud-to-edge training, and Gemma 4:12B active learning.</p>
+        <div class="project-tags">
+          <span class="tag">YOLOv8</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">Gemma 4 VLM</span>
+        </div>
+        <span class="card-expand-hint">Click for details</span>
+      </article>
+
+      <article class="project-card" id="project-10"
+               data-title="Retail ERP &amp; POS Business System (C# / .NET WinForms)"
+               data-image="src/images/image-project-11-1.jpg, src/images/image-project-11-2.jpg, src/images/image-project-11-3.jpg"
+               data-detail="Designed and implemented a desktop retail ERP and point-of-sale system (V2) in C#/.NET Windows Forms for managing media inventory (books, video games, movies) and store checkouts. Built with a clean separation between UI and business logic plus UML class modeling before and after implementation. Key capabilities include separate Inventory and POS views synchronized over shared CSV/XML data storage, attribute-based search, wholesale stock replenishment, shopping cart &amp; strict input/stock validation (preventing duplicate IDs, negative values, or overselling), live receipt &amp; PDF export, and full customer refund/return handling.">
+        <div class="project-card-accent"></div>
+        <h3 class="project-name">Retail ERP &amp; POS System (C# / .NET)</h3>
+        <p class="project-desc">Desktop inventory and point-of-sale application with CSV/XML persistence, receipt generation, and return handling.</p>
+        <div class="project-tags">
+          <span class="tag">C# / .NET</span>
+          <span class="tag">WinForms</span>
+          <span class="tag">Separation of Concerns</span>
+        </div>
+        <span class="card-expand-hint">Click for details</span>
+      </article>
       </div>
 
     </section>
