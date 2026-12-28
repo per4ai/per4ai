@@ -43,7 +43,6 @@ I am a specialized **System Developer and AI Architect** with a focus on bridgin
 
 <div align="center">
 
-![Per's GitHub stats](https://github-readme-stats.vercel.app/api?username=per4ai&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=per4ai&layout=compact&theme=radical)
 
 </div>
