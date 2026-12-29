@@ -12,10 +12,7 @@ jobseek_job/
 bakgrund/
 prompts/
 proj_docs/
-backup/
-backup2/
-backup3/
-backup_sv_v2/
+backup*/
 src_backup/
 src/Sceendumps/
 namnlös mapp/
@@ -25,9 +22,11 @@ Kandidat.pdf
 Kandidat.rtf
 Magister_Master.pdf
 Magister_Master.rtf
+Magister_Program-BRP-kurskod.pdf
 Magister_Program-BRP-kurskod.rtf
 Yrkeshögskola.pdf
 Yrkeshögskola.rtf
+Tidigare relevanta erfarenheter.pdf
 CV*Your Name*
 index2.html
 projects.html
